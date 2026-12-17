@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Global Teaching Challenge: contraste crítico de experiencias internacionales, cocreación y reflexión intercultural. Semana 8, RA7, Misión EDU 2030.">
+<title>Global Teaching Challenge | Misión EDU 2030</title>
+<style>
+:root{--navy:#092f42;--teal:#176c66;--ink:#193442;--muted:#526672;--lime:#c4ed8d;--paper:#f3f7f5;--line:#d6e2dc;--white:#fff;--green:#e5f4e9;--amber:#fff3da;--shadow:0 12px 34px #092f4210}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#0b645f;text-underline-offset:3px}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #9a5200;outline-offset:3px}.skip{position:absolute;left:12px;top:-80px;z-index:99;background:white;padding:10px}.skip:focus{top:10px}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.12;margin-bottom:12px;letter-spacing:-.035em}h2{font-size:1.6rem;line-height:1.25;margin-bottom:12px}h3{font-size:1.08rem;line-height:1.35;margin-bottom:9px}p{margin-bottom:12px}small,.muted{color:var(--muted)}[hidden]{display:none!important}
+.top{background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(20px,calc((100vw - 1150px)/2));flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;color:var(--navy)}.brand-mark{display:grid;place-items:center;background:var(--navy);color:var(--lime);border-radius:12px;width:46px;height:46px;font-size:24px}.brand small{display:block;font-weight:500;font-size:12px}.top nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;font-weight:650}
+main{max-width:1170px;margin:auto;padding:24px 20px 40px}.hero{background:var(--navy);color:white;border-radius:22px;padding:32px;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:28px;align-items:center}.kicker{font-size:.83rem;font-weight:750;letter-spacing:.04em;color:var(--teal);margin-bottom:8px}.hero .kicker{color:var(--lime)}.hero p{color:#e1eeef;max-width:740px;margin-bottom:0}.hero-goal{background:#ffffff15;border:1px solid #ffffff40;border-radius:14px;padding:18px}.hero-goal strong{display:block;font-size:2.3rem;line-height:1.1;color:var(--lime);margin:5px 0}.hero-goal small{color:#e1eeef}.notice{background:white;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px 0;display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap}.notice p{margin:0;max-width:66ch;font-size:.9rem}.save-control{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:650}input[type=checkbox]{accent-color:var(--teal);width:20px;height:20px;flex-shrink:0}.workspace{display:grid;grid-template-columns:235px minmax(0,1fr);gap:18px;align-items:start}.side,.panel,.sources{background:#fff;border:1px solid var(--line);border-radius:16px}.side{padding:15px;position:sticky;top:16px}.side h2{font-size:1rem;margin-bottom:10px}.step{width:100%;display:flex;align-items:center;gap:9px;text-align:left;border:1px solid transparent;padding:10px;background:white;color:var(--muted);border-radius:9px;margin:3px 0;font-weight:650}.step[aria-current=step]{background:#e8f3ee;color:var(--navy);border-color:#c7ddd3}.num{width:28px;height:28px;display:grid;place-items:center;flex-shrink:0;background:#eef3f3;color:var(--teal);border-radius:50%;font-weight:800;font-size:.86rem}.step[aria-current=step] .num{background:var(--teal);color:#fff}.side hr{border:0;border-top:1px solid var(--line);margin:15px 0}.side p{font-size:.87rem;color:var(--muted)}.side .link-button{border:0;background:transparent;color:var(--teal);text-decoration:underline;text-align:left;padding:5px 0;font-size:.88rem}
+.panel{padding:26px;box-shadow:var(--shadow);min-width:0}.lead{color:var(--muted);max-width:72ch}.field{display:flex;flex-direction:column;gap:5px;margin:13px 0}.field label{font-weight:700}.field small{font-size:.85rem}input[type=text],textarea,select{border:1px solid #7b9991;background:#fcfefd;color:var(--ink);padding:10px 11px;border-radius:9px;width:100%;min-width:0}textarea{resize:vertical;min-height:76px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid .field{margin:6px 0}.callout{background:#eef8f1;border-left:4px solid var(--teal);padding:13px 15px;border-radius:0 10px 10px 0;margin:15px 0;font-size:.93rem}.callout p:last-child{margin:0}.actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:18px;margin-top:20px;border-top:1px solid var(--line)}.btn{border:1px solid var(--teal);background:var(--teal);color:#fff;padding:11px 15px;border-radius:10px;font-weight:700}.btn.secondary{background:#fff;color:var(--teal)}.btn.subtle{background:#e7f2ee;color:var(--navy);border-color:#aac7bc}.status{font-size:.9rem;color:var(--muted);min-height:1.4em}.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}.metric{border:1px solid var(--line);border-radius:12px;padding:13px;background:#f7fbf8;min-width:0}.metric span{display:block;font-size:.83rem;color:var(--muted);font-weight:700}.metric strong{display:block;font-size:1.75rem;line-height:1.25;color:var(--navy);overflow-wrap:anywhere}.bar{height:8px;border-radius:20px;background:#d6e2dc;overflow:hidden;margin-top:7px}.bar>span{background:var(--teal);height:100%;width:0;display:block}.criteria{display:grid;gap:12px}.criterion{border:1px solid var(--line);border-radius:12px;padding:15px}.criterion .ref{font-size:.8rem;font-weight:700;color:var(--teal);margin:0 0 5px}.criterion h3{margin:0 0 6px}.criterion p{font-size:.91rem;color:var(--muted)}.criterion label{font-size:.88rem}.criterion textarea{min-height:62px}.criterion select{padding:9px}.criterion h4{font-size:.93rem;margin:12px 0 5px}.scope{background:#f0f5f2;padding:8px 10px;border-radius:8px;margin-bottom:8px}.scope .field{margin:5px 0}.badge{display:inline-block;padding:3px 8px;font-size:.76rem;border-radius:7px;background:#e7f2ee;color:#115c4f;font-weight:750}.previous{padding:9px 12px;background:#f3f7f5;border-radius:8px;margin:6px 0 12px;font-size:.86rem;white-space:pre-wrap;overflow-wrap:anywhere}.problem{margin:15px 0;padding:13px 15px;border:1px solid #d4a456;background:#fff4dd;border-radius:10px;color:#663b13}.success{margin:15px 0;padding:13px 15px;border:1px solid #95c8a0;background:#e5f4e9;border-radius:10px;color:#144c32}.summary-table{border-collapse:collapse;width:100%;font-size:.87rem;table-layout:fixed}.summary-table th,.summary-table td{text-align:left;border:1px solid var(--line);padding:9px 8px;vertical-align:top;overflow-wrap:anywhere}.summary-table th{background:#e7f2ee}.summary-table th:first-child{width:40%}.sources{margin-top:20px;padding:15px 18px}.sources li{margin:9px 0;overflow-wrap:anywhere}.footer{text-align:center;color:var(--muted);font-size:.82rem;margin-top:22px}.print-only{display:none}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:24px}.hero-goal{max-width:345px}.workspace{grid-template-columns:1fr}.side{position:static}.side nav{display:grid;grid-template-columns:1fr 1fr;gap:4px}.panel{padding:19px}.side hr{margin:8px 0}}
+@media(max-width:500px){main{padding:12px 11px 28px}.hero{padding:20px 16px}.top{padding:11px}.panel{padding:15px 12px}.metric-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr;gap:0}.step{font-size:.84rem;padding:8px 4px}.criterion{padding:12px}.btn{width:100%}.actions{flex-direction:column}.summary-table td,.summary-table th{padding:6px 4px;font-size:.76rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}@media print{.top,.hero,.notice,.workspace,.sources,.footer,.skip{display:none!important}.print-only{display:block;color:#000;font-family:Arial,sans-serif}.print-only h1{font-size:22pt}.print-only pre{white-space:pre-wrap;overflow-wrap:anywhere;font:11pt/1.45 Arial,sans-serif}body{background:white}main{padding:0}}
+
+.case-grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0 20px}
+.case-card{border:1px solid var(--line);border-radius:13px;background:#f9fcfa;padding:15px;min-width:0}
+.case-card h3{color:var(--navy);margin:5px 0 8px}.case-card p{font-size:.93rem;margin-bottom:9px}
+.case-card .case-type{font-size:.79rem;font-weight:750;color:var(--teal)}
+.case-card a{overflow-wrap:anywhere}.case-analysis{border:1px solid var(--line);border-radius:14px;padding:17px;margin:16px 0;background:#fbfdfc}.case-analysis .field{margin-top:12px}.case-analysis textarea{min-height:98px}
+.small-note{color:var(--muted);font-size:.9rem}
+.checklist{list-style:none;margin:12px 0;padding:0;display:grid;gap:7px}.checklist li{border-radius:9px;padding:9px 12px;background:#f3f7f5;display:flex;align-items:flex-start;gap:9px;overflow-wrap:anywhere}.checklist .tick{font-weight:800;min-width:100px;color:var(--teal)}.checklist .pending{color:#82511b}
+.group-block{border:1px solid var(--line);border-radius:12px;padding:15px;margin:14px 0}.group-block .grid{gap:12px}
+#progress-meta{font-size:.85rem;color:var(--muted);margin:6px 0}progress{width:100%;height:10px;accent-color:var(--teal)}
+#import-wrap{display:inline-block;margin-top:5px}.file-input:focus-visible{outline:3px solid #9a5200;outline-offset:3px}.sources a{overflow-wrap:anywhere}.status:empty{min-height:0}
+.print-only pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){.case-grid{grid-template-columns:1fr}.checklist li{display:block}.checklist .tick{display:block;margin-bottom:3px}}
+</style></head>
+<body>
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<header class="top"><a class="brand" href="index.html#inicio"><span class="brand-mark" aria-hidden="true">M</span><span>Misión EDU 2030<small>Innovación Docente Global</small></span></a><nav aria-label="Navegación principal"><a href="index.html#laboratorio">Volver al portal</a><a href="https://classroom.google.com/c/ODgzOTY2MDgyODYw">Google Classroom</a></nav></header>
+<main id="main">
+<section class="hero" aria-labelledby="title"><div><div class="kicker">SEMANA 8 · RA7 · 65 MINUTOS</div><h1 id="title">Global Teaching Challenge</h1><p>Conecta perspectivas internacionales y cocrea una solución educativa pertinente. Contrasta dos experiencias documentadas, negocia decisiones con tus pares y justifica cómo las adaptarías a tu contexto.</p></div><div class="hero-goal"><span>Tu misión</span><strong>2 casos</strong><small>Una propuesta contextualizada, inclusiva y fundamentada.</small></div></section>
+<div class="notice"><p>Actividad formativa. Trabaja en equipo con un documento compartido; registra aquí aportes reales sin nombres completos ni datos sensibles. El laboratorio no sincroniza respuestas entre personas ni envía los datos a un servidor.</p><div><label class="save-control"><input type="checkbox" id="persist"> Guardar borrador en este equipo</label><div id="saveStatus" class="status" role="status"></div></div></div>
+<div class="workspace">
+<aside class="side"><h2>Ruta del laboratorio</h2><nav aria-label="Etapas del laboratorio" id="steps"></nav><hr><label for="progress"><strong>Avance del registro</strong></label><progress id="progress" max="4" value="0"></progress><p id="progress-meta">0 de 4 etapas documentadas</p><p class="small-note">El avance mide campos completados, no calidad académica.</p><button class="link-button" type="button" id="linear">Descargar guía lineal</button><br><button class="link-button" type="button" id="draft">Exportar borrador (.json)</button><br><label id="import-wrap" class="link-button" for="import">Importar borrador (.json)</label><input type="file" id="import" accept=".json,application/json" aria-label="Importar borrador JSON" class="file-input" style="max-width:100%;font-size:.85rem"><br><button class="link-button" type="button" id="reset">Borrar respuestas</button><p id="sideStatus" class="status" role="status"></p></aside>
+<section id="stage" class="panel" aria-labelledby="stageHeading"></section>
+</div>
+<details class="sources" id="sources"><summary><strong>Fuentes, referentes y fundamentación (APA 7)</strong></summary><p>Consulta los casos en sus fuentes originales. Los documentos de política orientan el diseño; los estudios y reportes institucionales describen experiencias concretas. No atribuyas eficacia causal ni reconocimiento académico cuando la fuente no lo demuestra.</p><div id="sourceList"></div></details>
+<p class="footer">Misión EDU 2030 · Liseth María González Alfaro · Proyecto académico de innovación docente</p>
+<section class="print-only"><h1>Informe del Global Teaching Challenge</h1><pre id="printText"></pre></section>
+<noscript><p class="problem">Para completar los campos interactivos, activa JavaScript. Si no puedes, utiliza la guía de aprendizaje de la Semana 8 y el esquema: necesidad, dos casos con fuente y límites, contraste, propuesta, roles, inclusión, evaluación, retroalimentación y reflexión.</p></noscript>
+</main>
+<script>
+"use strict";
+
+const CASES=[
+{id:"peru-es",country:"Perú · España",title:"Retos que nos unen",institution:"Universidad Nacional de Trujillo y Universidad de Burgos",type:"Estudio empírico · Formación docente",summary:"Experiencia de formación inicial del profesorado centrada en cocrear propuestas de didáctica de las ciencias sociales mediante trabajo sincrónico y asincrónico.",caution:"Examina el diseño y el contexto del estudio antes de transferir resultados a docentes en ejercicio.",ref:"San Martín Zapatero et al. (2022)",url:"https://doi.org/10.6018/red.521651"},
+{id:"col-ch",country:"Colombia · Chile",title:"Módulo COIL de Terapia Ocupacional",institution:"Escuela Colombiana de Rehabilitación y Universidad Autónoma de Chile",type:"Investigación-acción educativa",summary:"La experiencia binacional de formación de pregrado promovió el diálogo y reconocimiento intercultural mediante actividades colaborativas.",caution:"El estudio describe una experiencia situada; no permite asegurar el mismo efecto en otros programas.",ref:"Wiesner-Luna y Burgoa-Godoy (2023)",url:"https://doi.org/10.19053/22160159.v14.n37.2023.15548"},
+{id:"asu",country:"Estados Unidos",title:"Language Buddy",institution:"Arizona State University (ASU Online)",type:"Reporte institucional · IA",summary:"Recurso opcional basado en IA generativa para la práctica asincrónica en un curso de alemán (German 101).",caution:"Es un reporte de la universidad, no una evaluación causal del aprendizaje ni una experiencia COIL.",ref:"King (2024)",url:"https://news.asu.edu/20240827-science-and-technology-ai-powered-educational-experiences-underway-asu"},
+{id:"ou",country:"Reino Unido",title:"Microcredenciales y titulaciones",institution:"The Open University",type:"Oferta institucional documentada",summary:"Determinadas microcredenciales son elegibles para incorporarse a algunos programas de posgrado, sujetas a las condiciones de la titulación.",caution:"No equivale a acreditar insignias locales. Verifica requisitos, carga, evaluación y reconocimiento antes de considerar una adaptación.",ref:"The Open University (s. f.)",url:"https://www.open.ac.uk/courses/microcredentials/microcredentials-and-ou-qualifications/"}
+];
+const REFERENCES=[
+["Finnish National Agency for Education. (s. f.). ","National core curriculum for primary and lower secondary (basic) education",".","https://www.oph.fi/en/education-and-qualifications/national-core-curriculum-primary-and-lower-secondary-basic-education","Marco curricular · Finlandia. Competencias transversales y módulos multidisciplinarios."],
+["King, S. (2024, 27 de agosto). ","AI-powered educational experiences underway at ASU",". ASU News.","https://news.asu.edu/20240827-science-and-technology-ai-powered-educational-experiences-underway-asu","Reporte institucional · Estados Unidos."],
+["San Martín Zapatero, A., Di Giusto Valle, C., & Mendoza León, O. (2022). Aprendizaje colaborativo internacional en línea (COIL) en la formación inicial del profesorado en didáctica de las ciencias sociales. ","Revista de Educación a Distancia (RED), 22","(70).","https://doi.org/10.6018/red.521651","Estudio empírico · Perú y España · Español."],
+["The Open University. (s. f.). ","Microcredentials and OU qualifications",".","https://www.open.ac.uk/courses/microcredentials/microcredentials-and-ou-qualifications/","Oferta institucional · Reino Unido."],
+["U.S. Department of Education. (2024). ","A call to action for closing the digital access, design, and use divides: 2024 National Educational Technology Plan",".","https://www.govinfo.gov/app/details/GOVPUB-ED-PURL-gpo229250","Marco de política · Estados Unidos. Acceso, diseño y uso de tecnología."],
+["Wiesner-Luna, V., & Burgoa-Godoy, C. (2023). Experiencia de un aprendizaje colaborativo internacional entre instituciones de educación superior de Colombia y Chile. ","Praxis & Saber, 14","(37), e15548.","https://doi.org/10.19053/22160159.v14.n37.2023.15548","Estudio de investigación-acción · Colombia y Chile · Español."]
+];
+const STEPS=["Contexto y casos","Contraste crítico","Cocreación","Revisión y evidencia"];
+const MINS=[15,15,25,10];
+const FIELDS=[
+["team","Código del equipo","Ej.: Equipo A. Utiliza iniciales o códigos, no datos identificables.","text",0],
+["context","Contexto y población","Describe modalidad, nivel, diversidad y condiciones de acceso.","area",0],
+["need","Necesidad educativa y justificación","Delimita un problema real y qué evidencia disponible lo respalda. Si no tienes datos, indícalo.","area",0],
+["outcome","Resultado de aprendizaje esperado","Redacta un desempeño observable y pertinente para tu población.","area",0],
+["aEvidence","Caso A: contexto, práctica y evidencia","Indica qué se realizó, tipo de evidencia, hallazgo documentado y sección/página de la fuente; distingue descripción de resultado.","area",1],
+["aTransfer","Caso A: transferencia y límites","¿Qué principio adaptarías? ¿Qué condición o diferencia impide copiarlo directamente?","area",1],
+["bEvidence","Caso B: contexto, práctica y evidencia","Indica qué se realizó, tipo de evidencia, hallazgo documentado y sección/página de la fuente; distingue descripción de resultado.","area",1],
+["bTransfer","Caso B: transferencia y límites","¿Qué principio adaptarías? ¿Qué condición o diferencia impide copiarlo directamente?","area",1],
+["comparison","Síntesis comparativa","Identifica una convergencia, una diferencia y su implicación para tu contexto. Distingue políticas, experiencias y resultados.","area",1],
+["frame","Referente complementario (opcional)","Puedes vincular el currículo finlandés, el plan estadounidense de tecnología educativa u otra fuente real; cita y explica su alcance.","area",1,true],
+["title","Título de la solución","Nombre de la actividad o experiencia que cocrearán.","text",2],
+["proposal","Diseño de la experiencia y conexión con ambos casos","Describe actividades, secuencia, interacción y qué elemento de cada caso se adapta. Explica por qué.","area",2],
+["assessment","Evaluación y evidencias de aprendizaje","Explica qué producto o desempeño demostrará el resultado, qué criterios usarás y cómo ofrecerás retroalimentación.","area",2],
+["inclusion","Inclusión, interculturalidad y flexibilidad","Incluye opciones equivalentes, participación equitativa, accesibilidad, respeto de perspectivas y alternativa asincrónica.","area",2],
+["technology","Tecnologías, viabilidad y ética","Selecciona solo recursos necesarios, acceso alternativo, tratamiento de datos y uso responsable de IA si procede.","area",2],
+["collab","Organización y evidencia de la cocreación","Describe cómo negociaron las decisiones y documentaron desacuerdos; referencia un registro de aportes (p. ej., historial de edición anonimizado).","area",2],
+["review","Retroalimentación entre pares","Registra el comentario real recibido y su origen mediante un código; si aún no ocurrió, deja pendiente.","area",3],
+["revision","Ajustes derivados de la retroalimentación","Identifica qué cambio realizaron y por qué; si mantuvieron una decisión, justifícalo.","area",3],
+["reflection","Reflexión intercultural individual","¿Qué aportó otra perspectiva? ¿Qué supuesto propio reconsideraste y qué llevarías a tu práctica?","area",3],
+["evidence","Evidencias y archivos para Classroom","Anota nombres de archivos, registro de roles, propuesta compartida y comentarios de revisión. No pegues enlaces privados con tokens.","area",3]
+];
+const ROLES=[
+["analysis","Análisis comparativo","Localizar y contrastar evidencia de los casos"],
+["design","Diseño y alineación","Coconstruir actividades, evaluación y producto"],
+["inclusion","Inclusión y participación","Revisar acceso, diversidad y participación equitativa"],
+["review","Revisión y documentación","Coordinar revisión, sistematizar acuerdos y evidencias"]
+];
+const KEY="mision-edu2030-global-ra7-v1";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const validCase=id=>CASES.some(c=>c.id===id);
+const caseBy=id=>CASES.find(c=>c.id===id);
+const filled=s=>typeof s==="string"&&s.trim().length>0;
+function empty(){return {schema:"global-ra7-v1",f:Object.fromEntries(FIELDS.map(x=>[x[0],""])),cases:["",""],roles:Object.fromEntries(ROLES.map(r=>[r[0],{member:"",contribution:""}]))}}
+function normalize(obj){
+ if(!obj||obj.schema!=="global-ra7-v1"||!obj.f||!Array.isArray(obj.cases)||!obj.roles)throw Error("Formato incompatible.");
+ const x=empty();
+ for(const f of FIELDS)if(typeof obj.f[f[0]]==="string")x.f[f[0]]=obj.f[f[0]].slice(0,12000);
+ x.cases=[0,1].map(i=>validCase(obj.cases[i])?obj.cases[i]:"");
+ if(x.cases[0]&&x.cases[0]===x.cases[1]){x.cases[1]="";x.f.bEvidence="";x.f.bTransfer="";x.f.comparison="";}
+ for(const r of ROLES)for(const k of ["member","contribution"])if(typeof obj.roles[r[0]]?.[k]==="string")x.roles[r[0]][k]=obj.roles[r[0]][k].slice(0,12000);
+ return x;
+}
+let state=empty(),stage=0,persist=false;
+try{const raw=localStorage.getItem(KEY);if(raw){state=normalize(JSON.parse(raw));persist=true;}}
+catch(e){$("saveStatus").textContent="No se pudo recuperar un borrador local. Puedes importar uno."}
+$("persist").checked=persist;
+if(persist)$("saveStatus").textContent="Se recuperó el borrador guardado en este equipo.";
+function save(){if(!persist)return;try{localStorage.setItem(KEY,JSON.stringify(state));$("saveStatus").textContent="Borrador guardado en este equipo."}catch(e){$("saveStatus").textContent="No se pudo guardar. Exporta tu borrador."}}
+function download(filename,body,mime="text/plain;charset=utf-8"){
+ const u=URL.createObjectURL(new Blob([body],{type:mime}));const a=document.createElement("a");a.href=u;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)
+}
+function field(id){
+ const f=FIELDS.find(x=>x[0]===id);
+ const v=state.f[id];
+ return '<div class="field"><label for="f-'+id+'">'+esc(f[1])+'</label><small id="hint-'+id+'">'+esc(f[2])+'</small>'+(f[3]==="text"?'<input type="text" maxlength="12000" id="f-'+id+'" data-field="'+id+'" aria-describedby="hint-'+id+'" value="'+esc(v)+'">':'<textarea maxlength="12000" id="f-'+id+'" data-field="'+id+'" aria-describedby="hint-'+id+'" rows="3">'+esc(v)+'</textarea>')+'</div>';
+}
+function caseSelector(i){
+ return '<div class="field"><label for="case-'+i+'">Selecciona la experiencia '+["A","B"][i]+'</label><select id="case-'+i+'" data-case="'+i+'"><option value="">Selecciona un caso</option>'+CASES.map(c=>'<option value="'+c.id+'"'+(c.id===state.cases[i]?' selected':'')+'>'+esc(c.country+' — '+c.title)+'</option>').join("")+'</select></div>';
+}
+function caseCard(c){return '<article class="case-card"><div class="case-type">'+esc(c.type)+'</div><h3>'+esc(c.country)+'<br>'+esc(c.title)+'</h3><p><strong>'+esc(c.institution)+'</strong></p><p>'+esc(c.summary)+'</p><p class="small-note"><strong>Para analizar:</strong> '+esc(c.caution)+'</p><a href="'+c.url+'" target="_blank" rel="noopener noreferrer">Abrir fuente: '+esc(c.ref)+' (nueva pestaña)</a></article>'}
+function analysisBlock(i){const c=caseBy(state.cases[i]),letter=["a","b"][i];
+ return '<div class="case-analysis"><h3>Experiencia '+["A","B"][i]+'</h3>'+(c?'<p><strong>'+esc(c.title)+'</strong> · '+esc(c.institution)+'</p><p>'+esc(c.type)+' — <a href="'+c.url+'" target="_blank" rel="noopener noreferrer">'+esc(c.ref)+' (nueva pestaña)</a></p>':'<p class="problem">Selecciona la experiencia correspondiente en la primera etapa.</p>')+field(letter+"Evidence")+field(letter+"Transfer")+'</div>';
+}
+function rolesHTML(){return ROLES.map(r=>'<div class="group-block"><h3>'+esc(r[1])+'</h3><p class="small-note">'+esc(r[2])+'. Una persona puede asumir varios roles; registren las contribuciones reales de cada integrante.</p><div class="field"><label for="role-'+r[0]+'-member">Código(s) de integrante</label><input type="text" id="role-'+r[0]+'-member" maxlength="12000" data-role="'+r[0]+'" data-key="member" value="'+esc(state.roles[r[0]].member)+'"></div><div class="field"><label for="role-'+r[0]+'-contribution">Contribución y evidencia verificable</label><textarea id="role-'+r[0]+'-contribution" maxlength="12000" data-role="'+r[0]+'" data-key="contribution" rows="2">'+esc(state.roles[r[0]].contribution)+'</textarea></div></div>').join("")}
+function check(){
+ const both=validCase(state.cases[0])&&validCase(state.cases[1])&&state.cases[0]!==state.cases[1];
+ const doneFields=i=>FIELDS.filter(f=>f[4]===i&&!f[5]).every(f=>filled(state.f[f[0]]));
+ const uniqueMembers=new Set(ROLES.flatMap(r=>state.roles[r[0]].member.split(/[,;\n]/).map(s=>s.trim().toLowerCase()).filter(Boolean)));
+ const roles=ROLES.every(r=>filled(state.roles[r[0]].member)&&filled(state.roles[r[0]].contribution));
+ return [
+ {t:"Contexto y dos experiencias diferentes seleccionadas",ok:doneFields(0)&&both},
+ {t:"Contraste crítico de ambos casos y síntesis comparativa",ok:doneFields(1)&&both},
+ {t:"Propuesta inclusiva, evaluación, roles y aportes documentados",ok:doneFields(2)&&roles&&uniqueMembers.size>=2},
+ {t:"Revisión real, ajustes, reflexión y registro de evidencias",ok:doneFields(3)}
+ ];
+}
+function updateProgress(){
+ const checks=check(),n=checks.filter(x=>x.ok).length;$("progress").value=n;$("progress-meta").textContent=n+" de 4 etapas documentadas";
+ if($("result"))$("result").innerHTML=statusHTML(checks)
+}
+function statusHTML(checks=check()){
+ const complete=checks.every(x=>x.ok);
+ return '<div class="'+(complete?"success":"problem")+'"><strong>'+ (complete?"Registro documental completo":"Registro en proceso")+'</strong><p>'+ (complete?"Los campos mínimos están registrados. La facilitadora revisará la calidad, veracidad y alineamiento de las evidencias en Classroom.":"Completa las etapas pendientes o exporta tu avance sin presentarlo como final.")+'</p></div><ul class="checklist">'+checks.map(c=>'<li><span class="tick'+(c.ok?'':' pending')+'">'+(c.ok?'Registrado':'Pendiente')+'</span><span>'+esc(c.t)+'</span></li>').join("")+'</ul>';
+}
+function render(focus=false){
+ $("steps").innerHTML=STEPS.map((x,i)=>'<button type="button" class="step" data-step="'+i+'"'+(i===stage?' aria-current="step"':'')+'><span class="num">'+(i+1)+'</span><span>'+esc(x)+'</span></button>').join("");
+ document.querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>go(Number(b.dataset.step)));
+ let h='<div class="kicker">ETAPA '+(stage+1)+' DE 4 · '+MINS[stage]+' MIN</div><h2 id="stageHeading" tabindex="-1">'+esc(STEPS[stage])+'</h2>';
+ if(stage===0){
+ h+='<p class="lead">Define una necesidad de tu contexto y un resultado de aprendizaje. Elige dos experiencias distintas del banco de casos; no es necesario contactar a las instituciones.</p>'+FIELDS.filter(f=>f[4]===0).map(f=>field(f[0])).join("")+'<h3>Banco de experiencias documentadas</h3><div class="case-grid">'+CASES.map(caseCard).join("")+'</div><div class="grid">'+caseSelector(0)+caseSelector(1)+'</div><p id="caseWarn" role="status" class="small-note"></p><div class="callout"><p><strong>Contexto comparado:</strong> el currículo de Finlandia y el plan estadounidense de tecnología educativa son referentes de política que puedes consultar como apoyo en la etapa 2.</p><p><a href="#sources" id="openSources">Consultar referencias complementarias</a></p></div>';
+ }
+ if(stage===1){h+='<p class="lead">Consulta las fuentes originales para justificar tus decisiones. No confundas una oferta institucional con un resultado empírico, ni un contexto escolar con uno universitario.</p>'+analysisBlock(0)+analysisBlock(1)+field("comparison")+field("frame")}
+ if(stage===2){h+='<p class="lead">Trabajen en un documento compartido y negocien una propuesta coherente. Integren ambos casos, distribuyan responsabilidades y aporten evidencias de participación. El laboratorio conserva un registro local, no sustituye la colaboración real.</p>'+FIELDS.filter(f=>f[4]===2).map(f=>field(f[0])).join("")+'<h3>Registro de roles y contribuciones</h3><p class="small-note">Usa códigos separados por comas o punto y coma, como D1, D2. Cada rol debe tener una contribución documentada; pueden distribuir varios roles a una misma persona.</p>'+rolesHTML()}
+ if(stage===3){h+='<p class="lead">Recupera el comentario real de un par y explica los cambios. Completa tu reflexión individual y exporta el informe. El estado de completitud no es una calificación.</p>'+FIELDS.filter(f=>f[4]===3).map(f=>field(f[0])).join("")+'<h3>Verificación del registro</h3><div id="result">'+statusHTML()+'</div><div class="actions"><button class="btn secondary" id="report" type="button">Descargar informe (.txt)</button><button class="btn subtle" id="print" type="button">Imprimir / guardar PDF</button></div>'}
+ h+='<div class="actions">'+(stage?'<button class="btn secondary" id="prev" type="button">Anterior</button>':'<button class="btn secondary" id="linearStage" type="button">Guía lineal descargable</button>')+(stage<3?'<button class="btn" id="next" type="button">Continuar</button>':'<button class="btn" id="return" type="button">Volver al inicio</button>')+'</div>';
+ $("stage").innerHTML=h;
+ $("stage").querySelectorAll("[data-field]").forEach(el=>el.oninput=()=>{state.f[el.dataset.field]=el.value;save();updateProgress()});
+ $("stage").querySelectorAll("[data-role]").forEach(el=>el.oninput=()=>{state.roles[el.dataset.role][el.dataset.key]=el.value;save();updateProgress()});
+ $("stage").querySelectorAll("[data-case]").forEach(el=>el.onchange=()=>{
+ const i=Number(el.dataset.case),other=1-i;
+ if(el.value&&el.value===state.cases[other]){$("caseWarn").textContent="Selecciona experiencias diferentes para cada caso.";el.value=state.cases[i];return}
+ if(state.cases[i]!==el.value&&[i===0?"aEvidence":"bEvidence",i===0?"aTransfer":"bTransfer","comparison","proposal","review","revision"].some(k=>filled(state.f[k]))){
+ if(!confirm("Cambiar la experiencia reiniciará el análisis de ese caso, la síntesis, la propuesta y su revisión. ¿Continuar?")){el.value=state.cases[i];return}
+ state.f[i===0?"aEvidence":"bEvidence"]="";state.f[i===0?"aTransfer":"bTransfer"]="";state.f.comparison="";state.f.proposal="";state.f.review="";state.f.revision="";
+ }
+ state.cases[i]=el.value;$("caseWarn").textContent=state.cases.every(Boolean)&&state.cases[0]!==state.cases[1]?"Dos experiencias diferentes seleccionadas.":"Selecciona los dos casos.";save();updateProgress();
+ });
+ if($("caseWarn"))$("caseWarn").textContent=state.cases.every(Boolean)&&state.cases[0]!==state.cases[1]?"Dos experiencias diferentes seleccionadas.":"Selecciona los dos casos.";
+ if($("openSources"))$("openSources").onclick=()=>$("sources").open=true;
+ if($("prev"))$("prev").onclick=()=>go(stage-1);
+ if($("next"))$("next").onclick=()=>go(stage+1);
+ if($("return"))$("return").onclick=()=>go(0);
+ if($("linearStage"))$("linearStage").onclick=()=>download("Guia_lineal_Global_Teaching_Challenge.txt","\ufeff"+linear());
+ if($("report"))$("report").onclick=()=>download("Informe_Global_Teaching_Challenge_RA7.txt","\ufeff"+record());
+ if($("print"))$("print").onclick=()=>{$("printText").textContent=record();window.print()};
+ updateProgress();
+ if(focus){$("stageHeading").focus();$("stageHeading").scrollIntoView({block:"nearest"})}
+}
+function go(i){stage=Math.max(0,Math.min(3,i));render(true)}
+function refText(r){return r[0]+r[1]+r[2]+" "+r[3]}
+function record(){
+ const checks=check(), lines=["MISIÓN EDU 2030 — GLOBAL TEACHING CHALLENGE","Semana 8 / RA7 | Autoevaluación formativa",checks.every(x=>x.ok)?"Registro documental completo (no equivale a una calificación).":"Registro en proceso. No se presume evidencia donde falten datos.","",
+ "CONTEXTO",...FIELDS.filter(f=>f[4]===0).map(f=>f[1]+":\n"+(state.f[f[0]].trim()||"[Pendiente]")),"","EXPERIENCIAS INTERNACIONALES"];
+ for(let i=0;i<2;i++){const c=caseBy(state.cases[i]);lines.push("Caso "+["A","B"][i]+": "+(c?c.title+" — "+c.institution+" ("+c.country+")":"[Pendiente]"));if(c)lines.push("Fuente: "+c.ref+". "+c.url,"Tipo: "+c.type);const l=i===0?"a":"b";lines.push("Contexto, práctica y evidencia:\n"+(state.f[l+"Evidence"].trim()||"[Pendiente]"),"Transferencia y límites:\n"+(state.f[l+"Transfer"].trim()||"[Pendiente]"))}
+ lines.push(...FIELDS.filter(f=>f[4]===1&&["comparison","frame"].includes(f[0])).map(f=>f[1]+":\n"+(state.f[f[0]].trim()||(f[5]?"[Opcional no registrado]":"[Pendiente]"))),"","PROPUESTA Y COCREACIÓN",...FIELDS.filter(f=>f[4]===2).map(f=>f[1]+":\n"+(state.f[f[0]].trim()||"[Pendiente]")),
+ "ROLES Y CONTRIBUCIONES",...ROLES.map(r=>r[1]+"\nIntegrante(s): "+(state.roles[r[0]].member.trim()||"[Pendiente]")+"\nContribución y evidencia: "+(state.roles[r[0]].contribution.trim()||"[Pendiente]")),"","REVISIÓN Y REFLEXIÓN",...FIELDS.filter(f=>f[4]===3).map(f=>f[1]+":\n"+(state.f[f[0]].trim()||"[Pendiente]")),"","VERIFICACIÓN DEL REGISTRO",...checks.map(c=>(c.ok?"Registrado: ":"Pendiente: ")+c.t),"","FUENTES DEL LABORATORIO (APA 7)",...REFERENCES.map(refText),"","Este informe es un registro de los datos aportados por el equipo. No valida su veracidad ni una alianza internacional. Adjunta los productos reales en Classroom.");
+ return lines.join("\n\n")
+}
+function linear(){
+ return ["GUÍA LINEAL — GLOBAL TEACHING CHALLENGE — SEMANA 8 / RA7","Duración orientativa: 65 minutos. Completa por escrito o en audio acompañado de evidencias, con los mismos criterios. Trabaja en un documento compartido si prefieres. No incluyas datos personales sensibles.",
+ "EXPERIENCIAS: selecciona dos distintas.",...CASES.map(c=>c.country+" — "+c.title+" | "+c.institution+" | "+c.type+"\n"+c.summary+"\n"+c.caution+"\n"+c.ref+": "+c.url),
+ ...STEPS.flatMap((s,i)=>["ETAPA "+(i+1)+": "+s+" ("+MINS[i]+" min)",...FIELDS.filter(f=>f[4]===i).map(f=>f[1]+(f[5]?" (opcional)":"")+": "+f[2]+"\n[Respuesta]"),...(i===2?ROLES.map(r=>r[1]+": código(s) y contribución con evidencia. "+r[2]+"\n[Respuesta]"):[])]),
+ "COMPROBACIÓN",...check().map(c=>"[ ] "+c.t),"Entrega la propuesta, contraste de dos fuentes, registro de contribuciones, revisión, reflexión y evidencias reales. El cumplimiento de campos no equivale a calidad ni nota académica.",
+ "REFERENCIAS (APA 7)",...REFERENCES.map(refText)].join("\n\n");
+}
+$("sourceList").innerHTML="<ul>"+REFERENCES.map(r=>'<li>'+esc(r[0])+'<em>'+esc(r[1])+'</em>'+esc(r[2])+' <a href="'+r[3]+'" target="_blank" rel="noopener noreferrer">Consultar fuente (nueva pestaña)</a><br><span class="small-note">'+esc(r[4])+'</span></li>').join("")+"</ul>";
+$("persist").onchange=()=>{persist=$("persist").checked;if(persist)save();else{try{localStorage.removeItem(KEY);$("saveStatus").textContent="Guardado desactivado; se eliminó el borrador local."}catch(e){$("saveStatus").textContent="No se pudo acceder al almacenamiento local."}}};
+$("linear").onclick=()=>download("Guia_lineal_Global_Teaching_Challenge.txt","\ufeff"+linear());
+$("draft").onclick=()=>download("Borrador_Global_Teaching_Challenge_RA7.json",JSON.stringify(state,null,2),"application/json;charset=utf-8");
+$("import").onchange=async e=>{
+ const f=e.target.files?.[0];if(!f)return;
+ try{if(f.size>1000000)throw Error("El archivo supera 1 MB.");const candidate=normalize(JSON.parse(await f.text()));if(confirm("¿Reemplazar las respuestas actuales por este borrador?")){state=candidate;save();render();$("sideStatus").textContent="Borrador importado correctamente."}}
+ catch(err){$("sideStatus").textContent="No se pudo importar el borrador: utiliza un archivo JSON exportado desde este laboratorio."}
+ finally{e.target.value=""}
+};
+$("reset").onclick=()=>{if(confirm("¿Borrar todas las respuestas de este laboratorio en este dispositivo?")){state=empty();stage=0;persist=false;$("persist").checked=false;try{localStorage.removeItem(KEY)}catch(e){}$("saveStatus").textContent="Borrador eliminado.";$("sideStatus").textContent="";render(true)}};
+window.addEventListener("beforeprint",()=>{$("printText").textContent=record()});
+render();
+</script></body></html>
